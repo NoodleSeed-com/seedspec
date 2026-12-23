@@ -90,4 +90,4 @@ We welcome contributions in these areas:
 
 ## License
 
-By contributing, you agree to license your work under our project's license terms.
+By contributing, you agree to license your contribution under the [Apache License, Version 2.0](LICENSE).

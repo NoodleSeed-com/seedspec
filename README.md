@@ -216,6 +216,11 @@ Currently, SeedSpec generates React components with TypeScript types, styled com
 
 SeedSpec is currently in the prototype phase, focusing on representing working prototypes with the ability to integrate with online services. While our initial development includes an example integration with Google Cloud services, our goal is to support a wide range of platforms and services in the future. This will enable developers to easily connect their SeedSpec applications to the tools and services they need. The prototype phase allows us to build a solid foundation for SeedSpec's core functionality and gather feedback from early users. This iterative approach ensures that we are on the right path towards achieving our long-term vision.
 
+## License
+
+The SeedSpec compiler, documentation, and examples are licensed under the
+[Apache License, Version 2.0](LICENSE).
+
 ## 📱 Contact & Support
 
 - **GitHub Issues**: Bug reports & feature requests
